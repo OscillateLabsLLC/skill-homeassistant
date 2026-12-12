@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.9](https://github.com/OscillateLabsLLC/skill-homeassistant/compare/v1.4.8...v1.4.9) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** lock filelock 4.x for Python 3.11+ (3.10 resolves 4.1.0) ([5fa4261](https://github.com/OscillateLabsLLC/skill-homeassistant/commit/5fa42619d3f715d91ab7e8e1ad0e0d78263449fb))
+* **deps:** lock filelock 4.x for Python 3.11+ (Python 3.10 stays supported) ([90af0e4](https://github.com/OscillateLabsLLC/skill-homeassistant/commit/90af0e4b8f51a1a2c3d2947a87711f341f7d593b))
+
 ## [1.4.8](https://github.com/OscillateLabsLLC/skill-homeassistant/compare/v1.4.7...v1.4.8) (2026-11-26)
 
 
